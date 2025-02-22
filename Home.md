@@ -19,6 +19,6 @@ Se aplicó la metodología CRISP-ML(Q) para garantizar un proceso replicable y d
 El repositorio de GitHub del proyecto contiene el código fuente, los archivos de datos procesados y los entregables requeridos. La presente wiki está organizada en secciones correspondientes a cada una de las fases del proyecto, facilitando la navegación y consulta de la información.
 
 ## Integrantes del Equipo
-* Líder del Grupo: [Julian David Parra]
-* Líder de analítica: [Estiven Suarez]
-* Líder de datos: [Daniel Felipe Ortiz}
+* Líder del Grupo: [Julian David Parra](https://github.com/Jdpf28)
+* Líder de analítica: [Estiven Suarez](https://github.com/bsalcedosuarez)
+* Líder de datos: [Daniel Felipe Ortiz](https://github.com/danielfortizv)
