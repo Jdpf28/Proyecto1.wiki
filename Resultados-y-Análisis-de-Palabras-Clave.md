@@ -2,10 +2,10 @@
 
 Se evaluaron tres modelos de aprendizaje supervisado para la detección de noticias falsas, obteniendo los siguientes resultados principales:
 - SVM con TF-IDF:
-* Precisión: 0.58
-* Recall: 1.00
-* F1-Score: 0.74
-* Comentario: Logró identificar todas las noticias falsas, pero su precisión se vio afectada debido a algunos falsos positivos.
+> * Precisión: 0.58
+> * Recall: 1.00
+> * F1-Score: 0.74
+> * Comentario: Logró identificar todas las noticias falsas, pero su precisión se vio afectada debido a algunos falsos positivos.
 
 - LightGBM:
 * Precisión: 0.94 (Clase 0) y 0.76 (Clase 1)
