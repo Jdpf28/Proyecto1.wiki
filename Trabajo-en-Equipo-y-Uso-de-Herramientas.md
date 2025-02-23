@@ -1,10 +1,10 @@
 ## Roles y Responsabilidades
 El desarrollo del proyecto se realizó en equipo, asignando los siguientes roles principales:
 
-*** Líder del Proyecto Julian: Coordinación general, planificación de actividades y consolidación de entregables.**
-*** Julian: Análisis y preparación de los datos, incluyendo perfilamiento y limpieza del dataset.**
-*** Julian, Estiven y Daniel: Implementación y evaluación de los modelos de aprendizaje automático.**
-*** Estiven y Daniel: Análisis de resultados, identificación de palabras clave y generación del archivo de predicciones.**
+* **Líder del Proyecto Julian: Coordinación general, planificación de actividades y consolidación de entregables.**
+* **Julian: Análisis y preparación de los datos, incluyendo perfilamiento y limpieza del dataset.**
+* **Julian, Estiven y Daniel: Implementación y evaluación de los modelos de aprendizaje automático.**
+* **Estiven y Daniel: Análisis de resultados, identificación de palabras clave y generación del archivo de predicciones.**
 
 
 ## Tareas Realizadas y Horas Dedicadas
