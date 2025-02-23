@@ -24,3 +24,20 @@ Se evaluaron tres modelos de aprendizaje supervisado para la detección de notic
 > * Comentario: Ofreció buenos resultados considerando su simplicidad y rapidez, aunque su recall para la clase 0 fue menor.
 
 El modelo seleccionado para las predicciones finales fue LightGBM, debido a su mejor equilibrio entre precisión y recall, así como su alto AUC-ROC de 0.87, lo que indica una capacidad sólida para diferenciar entre noticias falsas y verdaderas.
+
+## Análisis de Palabras Clave
+Para identificar las palabras más relevantes en la detección de noticias falsas, se realizó un análisis utilizando TF-IDF y N-grams, obteniendo los siguientes resultados:
+
+- Palabras Clave en Noticias Falsas:
+
+> * Términos comunes: “revelan”, “exclusivo”, “alerta”, “impactante”, “última hora”.
+> * Características: Uso frecuente de lenguaje sensacionalista y afirmaciones exageradas.
+
+* Palabras Clave en Noticias Verdaderas:
+
+> * Términos comunes: “oficial”, “confirmado”, “autoridades”, “informe”, “declaración”.
+> * Características: Lenguaje más objetivo y descriptivo, con menor uso de términos emocionales.
+- Patrones Detectados:
+
+> * El uso de adjetivos y verbos en forma imperativa es más común en las noticias falsas.
+> * Las combinaciones de palabras (bigrams y trigrams) como “gobierno revela”, “última hora impacto” y “confirmado por autoridades” mostraron diferencias significativas entre clases.
